@@ -1,0 +1,24 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Chakra Petch", ui-sans-serif, system-ui, sans-serif;
+  --color-casucci-red: #ec1c24;
+  --color-casucci-gray: #808184;
+  --color-casucci-dark: #1a1a1a;
+  --color-casucci-darker: #111111;
+}
+
+body {
+  background-color: var(--color-casucci-darker);
+  color: white;
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overscroll-behavior-y: none;
+}
+
+/* Hide scrollbar for clean app shell look */
+::-webkit-scrollbar {
+  width: 0px;
+  background: transparent;
+}
